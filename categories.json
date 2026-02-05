@@ -1,0 +1,10 @@
+[
+    {
+        "name": "Supermarket",
+        "budget_limit": 400.0
+    },
+    {
+        "name": "Drinks",
+        "budget_limit": 200.0
+    }
+]
